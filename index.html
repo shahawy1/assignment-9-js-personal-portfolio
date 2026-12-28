@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>أحمد حسن | مطور واجهات أمامية</title>
+    <meta
+      name="description"
+      content="الموقع الشخصي لأحمد حسن، مطور واجهات أمامية."
+    />
+    <link rel="icon" href="images\favicon.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&family=Cairo:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg container">
+        <a class="brand" href="#home"
+          ><span class="brand-icon">&lt;/&gt;</span><span>أحمد حسن</span></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-label="فتح القائمة"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto">
+            <li><a class="nav-link active" href="#home">الرئيسية</a></li>
+            <li><a class="nav-link" href="#about">عني</a></li>
+            <li><a class="nav-link" href="#portfolio">الأعمال</a></li>
+            <li><a class="nav-link" href="#experience">الخبرة</a></li>
+            <li><a class="nav-link" href="#testimonials">التوصيات</a></li>
+            <li><a class="nav-link" href="#contact">تواصل</a></li>
+          </ul>
+          <button
+            id="themeToggle"
+            class="theme-toggle"
+            aria-label="تبديل الوضع"
+          >
+            <span class="toggle-ball">☾</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="availability"><i></i> متاح للشغل الحر</span>
+            <p class="eyebrow">مرحباً، أنا 👋</p>
+            <h1>أحمد حسن</h1>
+            <span class="role-pill">Frontend Developer <b>✦</b></span>
+            <p class="hero-text">
+              بحول أفكارك لـ <span class="accent">تجارب رقمية مميزة</span>.
+              متخصص في بناء مواقع وتطبيقات ويب حديثة بأحدث التقنيات.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary-custom" href="#portfolio"
+                >استكشف أعمالي <span>↗</span></a
+              >
+              <a class="btn btn-outline-custom" href="#contact"
+                >تواصل معي <span>➤</span></a
+              >
+            </div>
+            <div class="tech-pills">
+              <span>React ⚛</span><span>TypeScript ◈</span
+              ><span>Tailwind ≋</span><span>Next.js N</span>
+            </div>
+          </div>
+          <div class="hero-art">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="profile-ring">
+              <img
+                src="images\hero-section-img-BKIkSNpb.png"
+                alt="صورة أحمد حسن"
+                onerror="
+                  this.style.display = 'none';
+                  this.parentElement.classList.add('profile-placeholder');
+                "
+              /><span class="placeholder-label">ضع صورتك هنا</span>
+            </div>
+            <span class="floating-tech tech-react">⚛</span
+            ><span class="floating-tech tech-code">&lt;/&gt;</span
+            ><span class="floating-tech tech-vue">V</span
+            ><span class="floating-tech tech-js">JS</span>
+          </div>
+        </div>
+        <a href="#about" class="scroll-hint">اكتشف المزيد <span>↓</span></a>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <small>من أنا</small>
+            <h2>عن <span>أحمد حسن</span></h2>
+            <i></i>
+          </div>
+          <div class="row align-items-center g-4 about-grid">
+            <div class="col-lg-6">
+              <div class="code-window">
+                <div class="window-bar">
+                  <span class="window-dots"><b></b><b></b><b></b></span
+                  ><span>ahmed.js</span>
+                </div>
+                <pre><code><span class="code-muted">// من أنا باختصار</span>
+<span class="code-purple">const</span> ahmed = {
+  <span class="code-green">name</span>: <span class="code-yellow">"أحمد حسن"</span>,
+  <span class="code-green">title</span>: <span class="code-yellow">"Frontend Developer"</span>,
+  <span class="code-green">experience</span>: <span class="code-yellow">"8 years"</span>,
+  <span class="code-green">location</span>: <span class="code-yellow">"Cairo, Egypt 🇪🇬"</span>,
+  <span class="code-green">skills</span>: [
+    <span class="code-yellow">"React", "Next.js"</span>,
+    <span class="code-yellow">"TypeScript", "Tailwind"</span>
+  ],
+  <span class="code-green">passion</span>: <span class="code-yellow">"Creating pixel-perfect UIs"</span>,
+  <span class="code-green">available</span>: <span class="code-purple">true</span>,
+  <span class="code-green">hireable</span>: <span class="code-purple">true</span>
+};
+<span class="code-purple">export default</span> ahmed;</code></pre>
+              </div>
+              <div class="stats-row">
+                <div><strong>50+</strong><span>مشروع</span></div>
+                <div><strong>8+</strong><span>سنوات</span></div>
+                <div><strong>35+</strong><span>عميل</span></div>
+              </div>
+            </div>
+            <div class="col-lg-6 about-copy">
+              <h3>بحب أحول الأفكار لواقع رقمي</h3>
+              <p>
+                مطور واجهات أمامية بخبرة +8 سنوات في بناء تطبيقات ويب حديثة
+                وتصميم تجارب مستخدم استثنائية.
+              </p>
+              <p>
+                بشتغل بأحدث التقنيات زي React و Next.js و TypeScript عشان أقدم
+                حلول عالية الجودة وتعدي التوقعات.
+              </p>
+              <div class="about-tags">
+                <span>حاسبات ومعلومات</span><span>تصميم واجهات</span
+                ><span>تطوير ويب</span>
+              </div>
+              <div class="offer-box">
+                <h4>ما أقدمه</h4>
+                <ul>
+                  <li>تطوير تطبيقات ويب متكاملة بـ React &amp; Next.js</li>
+                  <li>تصميم واجهات مستخدم حديثة وجذابة</li>
+                  <li>تحسين الأداء وسرعة التحميل</li>
+                  <li>تطوير مواقع متوافقة مع جميع الأجهزة</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <small>ما أتقنه</small>
+            <h2>المهارات و <span>التقنيات</span></h2>
+            <i></i>
+          </div>
+          <div class="row g-3 skill-grid">
+            <div class="col-md-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-title"><b>⚛</b><strong>React.js</strong></div>
+                <div class="progress"><span style="width: 92%"></span></div>
+                <p>خبرة متقدمة في بناء تطبيقات React معقدة</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-title"><b>N</b><strong>Next.js</strong></div>
+                <div class="progress"><span style="width: 88%"></span></div>
+                <p>تطوير تطبيقات SSR وSSG متقدمة</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-title">
+                  <b>TS</b><strong>TypeScript</strong>
+                </div>
+                <div class="progress"><span style="width: 90%"></span></div>
+                <p>كتابة كود آمن ومنظم بشكل احترافي</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-title">
+                  <b>≋</b><strong>Tailwind CSS</strong>
+                </div>
+                <div class="progress"><span style="width: 85%"></span></div>
+                <p>تصميم واجهات حديثة بسرعة عالية</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-title"><b>⬡</b><strong>Node.js</strong></div>
+                <div class="progress"><span style="width: 80%"></span></div>
+                <p>بناء APIs وخدمات الخلفية</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="skill-card">
+                <div class="skill-title"><b>F</b><strong>Figma</strong></div>
+                <div class="progress"><span style="width: 82%"></span></div>
+                <p>تصميم واجهات احترافية ونماذج تفاعلية</p>
+              </article>
+            </div>
+          </div>
+          <div class="tool-icons">
+            <span>🔴 Git</span><span>🟨 JavaScript</span><span>🟦 CSS</span
+            ><span>🟧 HTML5</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <small>أعمالي</small>
+            <h2>معرض <span>المشاريع</span></h2>
+            <i></i>
+          </div>
+          <div class="project-tabs" role="tablist">
+            <button class="project-tab active" data-filter="all">الكل</button
+            ><button class="project-tab" data-filter="web">مواقع الويب</button
+            ><button class="project-tab" data-filter="apps">التطبيقات</button
+            ><button class="project-tab" data-filter="design">التصميم</button
+            ><button class="project-tab" data-filter="shop">
+              التجارة الإلكترونية
+            </button>
+          </div>
+          <div class="row g-3 project-grid">
+            <div class="col-md-6 col-lg-4 project-item" data-category="shop">
+              <article class="project-card">
+                <div class="project-image">
+                  <img
+                    src="images\portfolio-1-BBJ9HaD5.png"
+                    alt="متجر إلكتروني"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/600x350/7c3aed/ffffff?text=E-Commerce'
+                    "
+                  />
+                </div>
+                <div class="project-body">
+                  <span class="project-type">موقع ويب</span>
+                  <h3>متجر إلكتروني متكامل</h3>
+                  <p>
+                    منصة تجارة إلكترونية حديثة مع نظام دفع آمن وإدارة المنتجات
+                  </p>
+                  <div class="tags">
+                    <span>React</span><span>Node.js</span><span>MongoDB</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 project-item" data-category="apps">
+              <article class="project-card">
+                <div class="project-image">
+                  <img
+                    src="images\portfolio-2-F8b-iTfx.png"
+                    alt="تطبيق إدارة المهام"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/600x350/38bdf8/ffffff?text=Task+App'
+                    "
+                  />
+                </div>
+                <div class="project-body">
+                  <span class="project-type">تطبيق</span>
+                  <h3>تطبيق إدارة المهام</h3>
+                  <p>تطبيق ويب تفاعلي لإدارة المهام مع ميزات التعاون الجماعي</p>
+                  <div class="tags">
+                    <span>Vue.js</span><span>Firebase</span
+                    ><span>Tailwind</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 project-item" data-category="design">
+              <article class="project-card">
+                <div class="project-image">
+                  <img
+                    src="images\portfolio-3-CorL6bc5.png"
+                    alt="موقع شخصي إبداعي"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/600x350/ec4899/ffffff?text=Portfolio+Design'
+                    "
+                  />
+                </div>
+                <div class="project-body">
+                  <span class="project-type">تصميم</span>
+                  <h3>موقع شخصي إبداعي</h3>
+                  <p>تصميم موقع شخصي بأسلوب عصري وألوان جريئة</p>
+                  <div class="tags">
+                    <span>Figma</span><span>UI/UX</span><span>Prototype</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 project-item" data-category="web">
+              <article class="project-card">
+                <div class="project-image">
+                  <img
+                    src="images\portfolio-4-TS862Pxr.png"
+                    alt="موقع شركة استشارية"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/600x350/2563eb/ffffff?text=Business+Website'
+                    "
+                  />
+                </div>
+                <div class="project-body">
+                  <span class="project-type">موقع ويب</span>
+                  <h3>موقع شركة استشارية</h3>
+                  <p>موقع احترافي لشركة استشارات مع نظام حجز المواعيد</p>
+                  <div class="tags">
+                    <span>Next.js</span><span>TypeScript</span
+                    ><span>Prisma</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 project-item" data-category="apps">
+              <article class="project-card">
+                <div class="project-image">
+                  <img
+                    src="images\portfolio-5-CA5zqLPi.png"
+                    alt="لوحة تحليلات اجتماعية"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/600x350/64748b/ffffff?text=Analytics'
+                    "
+                  />
+                </div>
+                <div class="project-body">
+                  <span class="project-type">تطبيق</span>
+                  <h3>لوحة تحليلات اجتماعية</h3>
+                  <p>منصة تحليل وإدارة حسابات التواصل الاجتماعي</p>
+                  <div class="tags">
+                    <span>React</span><span>Chart.js</span><span>API</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 project-item" data-category="shop">
+              <article class="project-card">
+                <div class="project-image">
+                  <img
+                    src="images\portfolio-6-BG34qIjS.png"
+                    alt="متجر أزياء فاخر"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/600x350/f59e0b/ffffff?text=Fashion+Store'
+                    "
+                  />
+                </div>
+                <div class="project-body">
+                  <span class="project-type">تجارة</span>
+                  <h3>متجر أزياء فاخر</h3>
+                  <p>منصة تسوق راقية للأزياء مع تجربة مستخدم استثنائية</p>
+                  <div class="tags">
+                    <span>Next.js</span><span>Stripe</span><span>Sanity</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 project-item" data-category="web">
+              <article class="project-card">
+                <div class="project-image">
+                  <img
+                    src="images\portfolio-7-D_mGnQLw.png"
+                    alt="موقع مطعم وتوصيل"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/600x350/ea580c/ffffff?text=Restaurant'
+                    "
+                  />
+                </div>
+                <div class="project-body">
+                  <span class="project-type">موقع ويب</span>
+                  <h3>موقع مطعم وتوصيل</h3>
+                  <p>منصة طلب طعام مع نظام توصيل وتتبع الطلبات</p>
+                  <div class="tags">
+                    <span>React</span><span>Express</span
+                    ><span>PostgreSQL</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 project-item" data-category="apps">
+              <article class="project-card">
+                <div class="project-image">
+                  <img
+                    src="images\portfolio-8-DmiljHRz.png"
+                    alt="تطبيق لياقة بدنية"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/600x350/06b6d4/ffffff?text=Fitness+App'
+                    "
+                  />
+                </div>
+                <div class="project-body">
+                  <span class="project-type">تطبيق</span>
+                  <h3>تطبيق لياقة بدنية</h3>
+                  <p>تطبيق متكامل لتتبع التمارين والتغذية والتقدم</p>
+                  <div class="tags">
+                    <span>React Native</span><span>Redux</span
+                    ><span>Firebase</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4 project-item" data-category="design">
+              <article class="project-card">
+                <div class="project-image">
+                  <img
+                    src="images\portfolio-9-BwS52lpH.png"
+                    alt="تصميم تطبيق جوال"
+                    onerror="
+                      this.src =
+                        'https://placehold.co/600x350/8b5cf6/ffffff?text=Mobile+UI'
+                    "
+                  />
+                </div>
+                <div class="project-body">
+                  <span class="project-type">تصميم</span>
+                  <h3>تصميم تطبيق جوال</h3>
+                  <p>تصميم UI/UX كامل لتطبيق جوال متعدد الوظائف</p>
+                  <div class="tags">
+                    <span>Figma</span><span>Adobe XD</span><span>Sketch</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="text-center mt-4">
+            <a href="#contact" class="btn btn-primary-custom"
+              >يلا نبدأ مشروعك القادم ↗</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <small>مسيرتي المهنية</small>
+            <h2>الخبرة <span>العملية</span></h2>
+            <i></i>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item right">
+              <span class="timeline-date">2022 - الآن</span>
+              <div class="timeline-card">
+                <h3>مطور واجهات أمامية أول</h3>
+                <h4>شركة التقنية المتقدمة</h4>
+                <p>
+                  قيادة فريق من 5 مطورين في بناء تطبيقات ويب معقدة باستخدام
+                  React و Next.js. تحسين أداء التطبيقات بنسبة 40% وتطوير نظام
+                  تصميم شامل.
+                </p>
+                <div class="tags">
+                  <span>React</span><span>Next.js</span><span>TypeScript</span
+                  ><span>Team Lead</span>
+                </div>
+              </div>
+            </article>
+            <article class="timeline-item left">
+              <span class="timeline-date">2020 - 2022</span>
+              <div class="timeline-card">
+                <h3>مطور Full Stack</h3>
+                <h4>استوديو الإبداع الرقمي</h4>
+                <p>
+                  تطوير أكثر من 25 موقع ويب وتطبيق للعملاء. العمل على مشاريع
+                  متنوعة من التجارة الإلكترونية إلى المنصات التعليمية باستخدام
+                  MERN Stack.
+                </p>
+                <div class="tags">
+                  <span>MongoDB</span><span>Express</span><span>React</span
+                  ><span>Node.js</span>
+                </div>
+              </div>
+            </article>
+            <article class="timeline-item right">
+              <span class="timeline-date">2019 - 2020</span>
+              <div class="timeline-card">
+                <h3>مطور واجهات أمامية</h3>
+                <h4>وكالة التسويق الرقمي</h4>
+                <p>
+                  تطوير واجهات مستخدم تفاعلية ومتجاوبة لحملات تسويقية متعددة.
+                  التعاون مع فريق التصميم لتحويل النماذج إلى تطبيقات عملية.
+                </p>
+                <div class="tags">
+                  <span>HTML/CSS</span><span>JavaScript</span><span>jQuery</span
+                  ><span>Bootstrap</span>
+                </div>
+              </div>
+            </article>
+            <article class="timeline-item left">
+              <span class="timeline-date">2018 - 2019</span>
+              <div class="timeline-card">
+                <h3>متدرب تطوير ويب</h3>
+                <h4>شركة البرمجيات الذكية</h4>
+                <p>
+                  برنامج تدريبي مكثف لمدة عام في تطوير الويب. تعلم أساسيات
+                  البرمجة وأفضل الممارسات والعمل على مشاريع حقيقية تحت إشراف
+                  مطورين محترفين.
+                </p>
+                <div class="tags">
+                  <span>Git</span><span>APIs</span
+                  ><span>Responsive Design</span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="row g-3 feature-cards">
+            <div class="col-md-4">
+              <div class="feature-card">
+                <b>🏅</b>
+                <h3>شهادات معتمدة</h3>
+                <p>
+                  AWS Certified Developer<br />Google UX Design Professional
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature-card">
+                <b>👥</b>
+                <h3>فرق العمل</h3>
+                <p>خبرة في العمل مع فرق متعددة التخصصات والثقافات</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature-card">
+                <b>💡</b>
+                <h3>الابتكار</h3>
+                <p>دائماً أبحث عن طرق جديدة لحل المشاكل التقنية</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <small>آراء العملاء</small>
+            <h2>ماذا يقول <span>العملاء</span></h2>
+            <i></i>
+          </div>
+          <div class="testimonial-wrap">
+            <button class="carousel-arrow prev" aria-label="السابق">‹</button>
+            <div class="testimonial-track">
+              <article class="testimonial-card">
+                <div class="client">
+                  <img
+                    src="images\avatar-1-DvihTPKl.jpg"
+                    alt="أحمد السعيد"
+                    onerror="this.style.display = 'none'"
+                  />
+                  <div>
+                    <h4>أحمد السعيد</h4>
+                    <small>مدير شركة التقنية الحديثة</small>
+                  </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p>
+                  “شغل أحمد معانا كان حاجة تانية خالص. قدم حلول مبتكرة لكل
+                  المشاكل اللي واجهتنا. الموقع اللي عمله عدى كل توقعاتنا في
+                  التصميم والأداء.”
+                </p>
+              </article>
+              <article class="testimonial-card">
+                <div class="client">
+                  <img
+                    src="images\avatar-2-CwUcGkzI.jpg"
+                    alt="سيف أسامة"
+                    onerror="this.style.display = 'none'"
+                  />
+                  <div>
+                    <h4>سيف أسامة</h4>
+                    <small>ميديا باير</small>
+                  </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p>
+                  “المتجر بتاعنا بقى محترف ومريح جداً في الاستخدام. مبيعاتنا
+                  زادت 60% في أول شهر. شكراً يا أحمد على المجهود الجبار!”
+                </p>
+              </article>
+              <article class="testimonial-card">
+                <div class="client">
+                  <img
+                    src="images\avatar-3-MKRsHcFc.jpg"
+                    alt="خالد صلاح"
+                    onerror="this.style.display = 'none'"
+                  />
+                  <div>
+                    <h4>خالد صلاح</h4>
+                    <small>مدير تطوير الأعمال</small>
+                  </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p>
+                  “شغل محترفين بجد ومواعيد مظبوطة. التطبيق اللي عمله لنا شغال زي
+                  الفل على كل الأجهزة. بننصح بيه جداً لأي مشروع.”
+                </p>
+              </article>
+              <article class="testimonial-card">
+                <div class="client">
+                  <img
+                    src="images\avatar-4-EAD2OaMD.avif"
+                    alt="أحمد الرفاعي"
+                    onerror="this.style.display = 'none'"
+                  />
+                  <div>
+                    <h4>أحمد الرفاعي</h4>
+                    <small>جرافيك ديزاينر</small>
+                  </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p>
+                  “تجربة ممتازة من الأول للآخر. أحمد سمع طلباتنا كويس وقدم أفكار
+                  برة الصندوق. الموقع الجديد عجب العملاء جداً.”
+                </p>
+              </article>
+              <article class="testimonial-card">
+                <div class="client">
+                  <img
+                    src="images\avatar-5-CDQD_dyw.jpg"
+                    alt="عمر عادل"
+                    onerror="this.style.display = 'none'"
+                  />
+                  <div>
+                    <h4>عمر عادل</h4>
+                    <small>مؤسس شركة ناشئة</small>
+                  </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p>
+                  “أحمد ساعدنا نحول الفكرة لواقع. الـ MVP اللي عمله كان ممتاز
+                  عشان نجذب مستثمرين. شطارة تقنية وإبداع ملوش حل.”
+                </p>
+              </article>
+              <article class="testimonial-card">
+                <div class="client">
+                  <img
+                    src="images\avatar-6-CMLrVfwj.avif"
+                    alt="كريم ياسر"
+                    onerror="this.style.display = 'none'"
+                  />
+                  <div>
+                    <h4>كريم ياسر</h4>
+                    <small>دكتور صيدلي</small>
+                  </div>
+                </div>
+                <div class="stars">★★★★★</div>
+                <p>
+                  “الشغل مع أحمد كان مريح ومنظم جداً. دايماً بيبعت تحديثات وبيرد
+                  بسرعة على أي تعديل. النتيجة النهائية أحسن من اللي كنا
+                  متخيلينه.”
+                </p>
+              </article>
+            </div>
+            <button class="carousel-arrow next" aria-label="التالي">›</button>
+          </div>
+          <div class="carousel-dots"></div>
+          <div class="cta-box">
+            <h3>جاهز تبدأ مشروعك؟</h3>
+            <p>يلا نشتغل سوا عشان نحول أفكارك لواقع مبهر</p>
+            <a class="btn btn-primary-custom" href="#contact">تواصل معي الآن</a
+            ><a class="btn btn-outline-custom" href="#portfolio"
+              >شاهد المزيد من الأعمال</a
+            >
+          </div>
+          <div class="stats-row stats-wide">
+            <div><strong>+12</strong><span>جائزة وتقدير</span></div>
+            <div><strong>+8</strong><span>سنوات خبرة</span></div>
+            <div><strong>+35</strong><span>عميل سعيد</span></div>
+            <div><strong>+50</strong><span>مشروع مكتمل</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <small>تواصل معي</small>
+            <h2>يلا نبدأ <span>مشروعك</span></h2>
+            <i></i>
+            <p>عندك فكرة مشروع؟ تعالى نتكلم ونحولها لواقع</p>
+          </div>
+          <div class="row g-4 contact-grid">
+            <div class="col-lg-6">
+              <form id="contactForm" class="contact-form">
+                <label
+                  >الاسم الكامل<input
+                    required
+                    type="text"
+                    placeholder="أدخل اسمك الكامل" /></label
+                ><label
+                  >البريد الإلكتروني<input
+                    required
+                    type="email"
+                    placeholder="example@email.com" /></label
+                ><label
+                  >رقم الهاتف<input
+                    type="tel"
+                    placeholder="+20 10 XXXX XXXX" /></label
+                ><label
+                  >نوع المشروع<select>
+                    <option>اختر نوع المشروع</option>
+                    <option>موقع ويب</option>
+                    <option>تطبيق</option>
+                    <option>متجر إلكتروني</option>
+                    <option>تصميم UI/UX</option>
+                    <option>أخرى</option>
+                  </select></label
+                ><label
+                  >الميزانية المتوقعة<select>
+                    <option>اختر الميزانية</option>
+                    <option>أقل من 20,000 جنيه</option>
+                    <option>20,000 - 50,000 جنيه</option>
+                    <option>50,000 - 100,000 جنيه</option>
+                    <option>أكثر من 100,000 جنيه</option>
+                  </select></label
+                ><label
+                  >تفاصيل المشروع<textarea
+                    rows="4"
+                    placeholder="احكيلي عن مشروعك..."
+                  ></textarea></label
+                ><button class="btn btn-primary-custom w-100" type="submit">
+                  ابعت الرسالة ↗
+                </button>
+                <p class="form-note" id="formNote">
+                  النموذج تجريبي — اربطه بخدمة إرسال عند نشر الموقع.
+                </p>
+              </form>
+            </div>
+            <div class="col-lg-6 contact-info">
+              <div class="contact-card">
+                <b>✉</b>
+                <div>
+                  <h4>البريد الإلكتروني</h4>
+                  <strong>ahmed@example.com</strong
+                  ><small>جاهز للرد خلال 24 ساعة</small>
+                </div>
+              </div>
+              <div class="contact-card">
+                <b>☎</b>
+                <div>
+                  <h4>رقم الهاتف</h4>
+                  <strong>+20 10 1234 5678</strong
+                  ><small>متاح من 9 صباحاً - 5 مساءً</small>
+                </div>
+              </div>
+              <div class="contact-card">
+                <b>⌖</b>
+                <div>
+                  <h4>الموقع</h4>
+                  <strong>القاهرة، مصر</strong><small>متاح للعمل عن بعد</small>
+                </div>
+              </div>
+              <div class="social-card">
+                <h4>تابعني على</h4>
+                <a href="#" aria-label="Behance">Bē</a
+                ><a href="#" aria-label="Dribbble">◉</a
+                ><a href="#" aria-label="Twitter">𝕏</a
+                ><a href="#" aria-label="LinkedIn">in</a
+                ><a href="#" aria-label="GitHub">⌘</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="#home"
+            ><span class="brand-icon">&lt;/&gt;</span> أحمد حسن</a
+          >
+          <p>
+            أؤمن بأن البرمجة فن. هدفي مش بس كتابة كود، بل خلق تجربة مستخدم سلسة
+            بتسيب أثر. بدمج التصميم الجمالي مع الأداء القوي عشان أقدم منتج نهائي
+            متكامل.
+          </p>
+          <a href="#" class="cv-link"
+            >تعرف على خبراتي حمل السيرة الذاتية (CV) ↗</a
+          ><small class="working"
+            >أعمل حالياً على: مشروع SaaS لإدارة الفريق <i></i
+          ></small>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <a href="#home">الرئيسية</a><a href="#about">عني</a
+          ><a href="#portfolio">الأعمال</a><a href="#experience">الخبرة</a
+          ><a href="#testimonials">التوصيات</a><a href="#contact">تواصل</a>
+        </div>
+        <div>
+          <h4>الخدمات</h4>
+          <a href="#contact">تطوير الويب</a
+          ><a href="#contact">تطوير التطبيقات</a
+          ><a href="#contact">تصميم UI/UX</a
+          ><a href="#contact">الاستشارات التقنية</a
+          ><a href="#contact">تحسين الأداء</a
+          ><a href="#contact">الصيانة والدعم</a>
+        </div>
+      </div>
+      <div class="copyright">© 2025 أحمد حسن. جميع الحقوق محفوظة.</div>
+    </footer>
+
+    <button
+      class="settings-toggle"
+      id="settingsToggle"
+      aria-label="تخصيص المظهر"
+    >
+      ⚙
+    </button>
+    <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+      ⌃
+    </button>
+    <div class="settings-overlay" id="settingsOverlay"></div>
+    <aside class="settings-sidebar" id="settingsSidebar">
+      <div class="settings-head">
+        <h3>تخصيص المظهر</h3>
+        <button id="settingsClose" aria-label="إغلاق">×</button>
+      </div>
+      <label
+        >نوع الخط<select id="fontSelect">
+          <option value="Alexandria">Alexandria</option>
+          <option value="Tajawal">Tajawal (الخط الافتراضي)</option>
+          <option value="Cairo">Cairo</option>
+        </select></label
+      >
+      <label
+        >لون الثيم<input type="color" id="accentPicker" value="#8057f5"
+      /></label>
+      <div class="color-swatches">
+        <button data-color="#8057f5" style="background: #8057f5"></button
+        ><button data-color="#0ea5e9" style="background: #0ea5e9"></button
+        ><button data-color="#10b981" style="background: #10b981"></button
+        ><button data-color="#ec4899" style="background: #ec4899"></button
+        ><button data-color="#f59e0b" style="background: #f59e0b"></button>
+      </div>
+      <button class="btn btn-outline-custom w-100" id="resetSettings">
+        إعادة الضبط
+      </button>
+    </aside>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
